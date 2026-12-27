@@ -1,0 +1,10 @@
+[
+  "test_parabank.py::test_account_balance",
+  "test_parabank.py::test_account_overview",
+  "test_parabank.py::test_bill_payment_page",
+  "test_parabank.py::test_invalid_login",
+  "test_parabank.py::test_logout",
+  "test_parabank.py::test_transfer_page",
+  "test_parabank.py::test_valid_login",
+  "test_parabank.py::test_website_availability"
+]
